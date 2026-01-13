@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký lịch khám</title>
+    <link rel="stylesheet" href="./form.css">
+</head>
+<body>
+    <div class="header">
+        <h1>Đăng ký lịch khám</h1>
+    </div>
+    <div class="nav">
+        <a class="item" href="./miniProject.html">Trang chủ</a>
+        <a class="item" href="./dichvu.html">Dịch vụ</a>
+        <a class="item" href="./form.html">Đăng ký lịch khám</a>
+    </div>
+    <form action="#" method="post">
+        <label for="name">Họ và tên:</label><br>
+        <input type="text" id="name" name="name" placeholder="Nhập họ tên"  required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" placeholder="example@gmail.com" required><br><br>
+
+        <label for="phone">Số điện thoại:</label><br>
+        <input type="tel" id="phone" name="phone" placeholder="Nhập số điện thoại" required><br><br>
+
+        <label for="date">Chọn dịch vụ</label><br>
+        <select id="service" name="service" required>
+            <option value="niềng">Niềng răng</option>
+            <option value="general_checkup" selected>Khám răng tổng quát</option>
+            <option value="scaling">Lấy cao răng</option>
+            <option value="whitening">Tẩy trắng răng</option>
+        </select><br><br>
+
+        <label for="date">Ngày khám</label><br />
+        <input type="date" name="Ngày khám" id="date"/>
+        <br><br>
+        <label for="ghi chú">Ghi chú thêm</label><br/>
+        <textarea name="ghi chú" id="ghi chú" placeholder="Yêu cầu thêm..."></textarea>
+        <br><br>
+        <input class="submit" type="submit" value="Gửi đăng ký">
+    </form>
+
+    <div class="footer">
+        <p>&#169; 2026 Nha khoa chăm sóc nụ cười Việt</p>
+        <p>Địa chỉ: 123 Đường Nụ Cười - Hotline: 0900 000 000</p>
+    </div>
+</body>
+</html>
